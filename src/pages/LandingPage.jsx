@@ -9,7 +9,6 @@ import {
   UtensilsCrossed,
   ShoppingBasket,
   Syringe,
-  Github,
   Sparkles,
   ShieldCheck,
   Heart,
@@ -22,6 +21,7 @@ import {
   Download,
   Play,
 } from 'lucide-react';
+import { Github } from '../components/common/GithubIcon';
 import Seo from '../components/seo/Seo';
 import BrandMark from '../components/brand/BrandMark';
 import { usePwaInstallContext } from '../context/PwaInstallContext';
