@@ -1112,16 +1112,16 @@ export default {
     featuresTitle: 'Eine App für den ganzen Haushalt',
     featuresSubtitle:
       'Jedes Modul löst eine echte Quelle von Familienstress. Nutze die, die du brauchst — sie arbeiten alle zusammen und bleiben immer synchron.',
-    osBadge: 'MIT-Lizenz',
+    osBadge: 'AGPL-Lizenz',
     osTitle: 'Kostenlos und Open Source — mit Absicht',
     osBody:
-      'myFAOS kostet nichts und wird es nie. Der komplette Quellcode ist öffentlich unter der MIT-Lizenz: Jeder kann ihn einsehen, ihm vertrauen, mitwirken oder sogar eine eigene Kopie betreiben. Keine Abos, keine Funktionen hinter einer Bezahlschranke, kein Verkauf der Daten deiner Familie. Einfach ein Werkzeug, das helfen soll.',
+      'myFAOS kostet nichts und wird es nie. Der komplette Quellcode ist öffentlich unter der AGPL-3.0-Lizenz: Jeder kann ihn einsehen, ihm vertrauen, mitwirken oder sogar eine eigene Kopie betreiben. Keine Abos, keine Funktionen hinter einer Bezahlschranke, kein Verkauf der Daten deiner Familie. Einfach ein Werkzeug, das helfen soll.',
     osStar: 'Auf GitHub mit Stern markieren',
     osStartUsing: 'Jetzt nutzen',
     valueAlwaysFreeTitle: 'Immer kostenlos',
     valueAlwaysFreeBody: 'Keine Preisschilder, keine Premium-Stufe. Jede Funktion, für jede Familie.',
     valueOpenSourceTitle: 'Open Source',
-    valueOpenSourceBody: 'Öffentlicher Code unter MIT-Lizenz, den du lesen, forken und verbessern kannst.',
+    valueOpenSourceBody: 'Öffentlicher Code unter der AGPL-3.0-Lizenz, den du lesen, forken und verbessern kannst.',
     valuePrivateTitle: 'Privat von Haus aus',
     valuePrivateBody: 'Keine Werbung und kein Tracking — die Daten deiner Familie bleiben deine.',
     valueRealtimeTitle: 'Echtzeit-Sync',
@@ -1144,7 +1144,7 @@ export default {
     finalCta: 'Familie erstellen',
     footerPrivacy: 'Datenschutz',
     footerTerms: 'AGB',
-    footerTagline: 'Kostenlos & Open Source unter der MIT-Lizenz.',
+    footerTagline: 'Kostenlos & Open Source unter der AGPL-3.0-Lizenz.',
     navFaq: 'FAQ',
     navBlog: 'Blog',
     footerBlog: 'Warum ich myFAOS gebaut habe',
@@ -1155,7 +1155,7 @@ export default {
     faqItems: [
       {
         q: 'Ist myFAOS wirklich kostenlos?',
-        a: 'Ja. Es gibt keine kostenpflichtige Stufe, keine ablaufende Testphase und keine Kartendaten. Die ganze App steht unter MIT-Lizenz — jede Funktion ist für jede Familie da.',
+        a: 'Ja. Es gibt keine kostenpflichtige Stufe, keine ablaufende Testphase und keine Kartendaten. Die ganze App steht unter der AGPL-3.0-Lizenz — jede Funktion ist für jede Familie da.',
       },
       {
         q: 'Kann ich es ohne Konto ausprobieren?',
@@ -1175,7 +1175,7 @@ export default {
       },
       {
         q: 'Und wenn ich den Code lesen oder ändern will?',
-        a: 'Nur zu. Das Repository ist öffentlich unter MIT-Lizenz: lesen, forken, selbst betreiben oder einen Pull Request aufmachen.',
+        a: 'Nur zu. Das Repository ist öffentlich unter der AGPL-3.0-Lizenz: lesen, forken, selbst betreiben oder einen Pull Request aufmachen. Nutzen andere deine geänderte Version, gibst du ihnen auch deren Quellcode.',
       },
     ],
     featCalendarTitle: 'Gemeinsamer Kalender',
