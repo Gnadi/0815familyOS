@@ -370,3 +370,13 @@ Per the MVP spec, these are intentionally **not** implemented:
 
 The Dashboard's `WorkloadBalance`, `HealthAlerts`, and `QuickAccess`
 widgets are static placeholders and match the provided design.
+
+## License
+
+Copyright (C) 2026 Johannes Gnadlinger
+
+myFAOS is free software under the GNU Affero General Public License, version 3
+or (at your option) any later version (`AGPL-3.0-or-later`) — see
+[LICENSE](LICENSE). You may use, study, change and share it, commercially too. Whoever
+passes on a changed version, or lets others use one over a network, must offer
+them its source code under the same license.

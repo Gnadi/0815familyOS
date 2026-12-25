@@ -1114,16 +1114,16 @@ export default {
     featuresTitle: 'One app for the whole household',
     featuresSubtitle:
       'Each module solves one real source of family stress. Use the ones you need — they all work together, and they all stay in sync.',
-    osBadge: 'MIT licensed',
+    osBadge: 'AGPL licensed',
     osTitle: 'Free and open source — by design',
     osBody:
-      "myFAOS costs nothing and always will. The full source code is public under the MIT license, so anyone can inspect it, trust it, contribute to it, or even run their own copy. No subscriptions, no paywalled features, no selling your family's data. Just a tool built to help.",
+      "myFAOS costs nothing and always will. The full source code is public under the AGPL-3.0 license, so anyone can inspect it, trust it, contribute to it, or even run their own copy. No subscriptions, no paywalled features, no selling your family's data. Just a tool built to help.",
     osStar: 'Star on GitHub',
     osStartUsing: 'Start using it',
     valueAlwaysFreeTitle: 'Always free',
     valueAlwaysFreeBody: 'No price tags, no premium tier. Every feature, for every family.',
     valueOpenSourceTitle: 'Open source',
-    valueOpenSourceBody: 'Public MIT-licensed code you can read, fork, and improve.',
+    valueOpenSourceBody: 'Public AGPL-licensed code you can read, fork, and improve.',
     valuePrivateTitle: 'Private by default',
     valuePrivateBody: "No ads and no tracking — your family's data stays yours.",
     valueRealtimeTitle: 'Real-time sync',
@@ -1146,7 +1146,7 @@ export default {
     finalCta: 'Create your family',
     footerPrivacy: 'Privacy',
     footerTerms: 'Terms',
-    footerTagline: 'Free & open source under the MIT license.',
+    footerTagline: 'Free & open source under the AGPL-3.0 license.',
     navFaq: 'FAQ',
     navBlog: 'Blog',
     footerBlog: 'Why I built myFAOS',
@@ -1157,7 +1157,7 @@ export default {
     faqItems: [
       {
         q: 'Is myFAOS actually free?',
-        a: 'Yes. There is no paid tier, no trial that expires, and no card to enter. The whole app is MIT-licensed, so every feature is available to every family.',
+        a: 'Yes. There is no paid tier, no trial that expires, and no card to enter. The whole app is AGPL-licensed, so every feature is available to every family.',
       },
       {
         q: 'Can I try it before creating an account?',
@@ -1177,7 +1177,7 @@ export default {
       },
       {
         q: 'What if I want to read or change the code?',
-        a: 'Go ahead. The repository is public under the MIT license: read it, fork it, run your own copy, or open a pull request.',
+        a: 'Go ahead. The repository is public under the AGPL-3.0 license: read it, fork it, run your own copy, or open a pull request. If others use your changed version, you share its source with them too.',
       },
     ],
     featCalendarTitle: 'Shared Calendar',
