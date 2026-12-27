@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { Outlet } from 'react-router-dom';
+import { Analytics } from '@vercel/analytics/react';
 import { UIPreferencesProvider } from '../../context/UIPreferencesContext';
 import { AuthProvider } from '../../context/AuthContext';
 import { PwaInstallProvider } from '../../context/PwaInstallContext';
@@ -23,6 +24,7 @@ export default function RootLayout() {
           <PwaInstallProvider>
             <Outlet />
             <InstallPrompt />
+            <Analytics />
           </PwaInstallProvider>
         </AuthProvider>
       </UIPreferencesProvider>

@@ -5,6 +5,10 @@ import tailwindcss from '@tailwindcss/vite';
 export default defineConfig({
   plugins: [react(), tailwindcss()],
   server: { port: 5173, host: true },
+  ssr: {
+    // Bundle @vercel/analytics with the SSR build to avoid import errors
+    noExternal: ['@vercel/analytics'],
+  },
   ssgOptions: {
     script: 'async',
     formatting: 'minify',
